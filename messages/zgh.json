@@ -19,7 +19,13 @@
 	"filename-placeholder": "ⵙⴽⵛⵎ ⵉⵙⵎ ⵏ ⵓⴼⴰⵢⵍⵓ",
 	"back-to-home": "ⴰⵖⵓⵍ ⵙ ⵓⵙⵏⵓⴱⴳ",
 	"my-language": "ⵜⵓⵜⵍⴰⵢⵜ ⵉⵏⵓ",
-	"button-save": "ⵃⴹⵓ",
+	"button-save": "ⵙⴽⵍⵙ ⵉ ⵉⵎⴰⵍ",
 	"button-cancel": "ⵙⵔ",
-	"error": "ⵉⵍⵍⴰ ⴽⵔⴰ ⵏ ⵓⵎⵓⴽⵔⵉⵙ!"
+	"error": "ⵉⵍⵍⴰ ⴽⵔⴰ ⵏ ⵓⵎⵓⴽⵔⵉⵙ!",
+	"home-text": "ⴰⵙⵏⵓⴱⴳ",
+	"books-text": "ⵉⴷⵍⵉⵙⵏ",
+	"book-text": "ⴰⴷⵍⵉⵙ",
+	"about-text": "ⵖⴼ",
+	"source-code": "ⵉⵏⵉⴳⵍ ⵏ ⵓⵙⴰⴳⵎ",
+	"see-here": "ⵥⵕ ⴷⴰ"
 }
