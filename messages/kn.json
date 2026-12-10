@@ -2,6 +2,7 @@
 	"@metadata": {
 		"authors": [
 			"Nayvik",
+			"Srf123",
 			"ಮಲ್ನಾಡಾಚ್ ಕೊಂಕ್ಣೊ"
 		]
 	},
@@ -12,5 +13,5 @@
 	"filename-placeholder": "ಕಡತದ ಹೆಸರು ನಮೂದಿಸಿ",
 	"my-language": "ನನ್ನ ಭಾಷೆ",
 	"button-save": "ಭವಿಷ್ಯಕ್ಕಾಗಿ ಉಳಿಸಿ",
-	"button-cancel": "ರದ್ದುಮಾಡು"
+	"button-cancel": "ರದ್ದುಮಾಡಿ"
 }
