@@ -1,0 +1,37 @@
+{
+	"@metadata": {
+		"authors": [
+			"Dhondup"
+		]
+	},
+	"bookreader-name": "ཝི་ཀི་མེ་ཌི་ཡ། - དཔེ་ཀློག",
+	"bookreader-desc": "དཔེ་ཀློག་ཟེར་བ་ནི་ཝི་ཀི་མེ་ཌི་ཡའི་ནང་ནས་PDF/DjVuཡི་རྣམ་པ་ཅན་གྱི་དཔེ་དེབ་རིགས་ཀློག་བྱེད་ཀྱི་ཡོད་ཆས་ཤིག་ཡིན།",
+	"bookreader-heading": "དཔེ་ཀློག",
+	"changelanguage": "སྐད་ཡིག་བརྗེ།",
+	"byurl-placeholder": "ཝི་ཀི་མེ་ཌི་ཡའི་མ་ལག་ནང་ནས་PDF/DjVuཡི་དྲ་ཐག་ཞོག",
+	"form-submit": "འབུལ་སྤྲོད།",
+	"or-text": "ཡང་ན་",
+	"and-text": "དང་",
+	"wiki-projects": "ཝི་ཀི་ཡིག་མཛོད་ཀྱི་མ་ལག",
+	"label-filename": "ཡིག་ཆའི་མིང་ནི།",
+	"filename-placeholder": "ཡིག་ཆའི་མིང་ཞིག་ཞོག",
+	"back-to-home": "གཙོ་ངོས་སུ་ལོག",
+	"my-language": "ངའི་སྐད་ཡིག",
+	"button-save": "གཞུག་གི་ཆེད་དུ་ཉར་ཚགས།",
+	"button-cancel": "ཕྱིར་འཐེན།",
+	"error": "ནོར་འཁྲུལ་ཞིག་བྱུང་སོང་།",
+	"embebed-not-supported": "དཔེ་ཀློག་ནང་Embed code སྤྱོད་མི་ཐུབ།",
+	"home-text": "གཙོ་ངོས།",
+	"books-text": "དཔེ་དེབ།",
+	"book-text": "དཔེ་དེབ།",
+	"about-text": "སྐོར།",
+	"context-text": "སྐབས་བསྟུན་གྱི་དོན་དུ།",
+	"createby-heading": "བཟོ་མཁན་དང་རྒྱུན་སྐྱོང་བྱེད་མཁན་ནི།",
+	"poweredby-heading": "བསྐྱར་ཞིབ་བདག་འཛིན་མཁན་ནི་",
+	"selected-language": "བདམས་ཟིན་པའི་སྐད་ཡིག",
+	"success-text": "ལེགས་གྲུབ།",
+	"preference-saved": "ཁྱེད་ཀྱི་དཔྱད་གཞིའི་རྒྱུ་ཆ་ཉར་ཚགས་བྱས་ཟིན།",
+	"source-code": "མ་ཕྱིའི་ཨང་བརྡ།",
+	"integration-heading": "ཝི་ཀི་ཡིག་མཛོད་ནང་གི་མཉམ་སྦྲེལ།",
+	"see-here": "འདི་ནས་གཟིགས།"
+}
